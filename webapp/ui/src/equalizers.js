@@ -242,6 +242,15 @@ export default [
     instructions: 'Use Spotify\'s built-in equalizer only as the last resort! Go to Settings and adjust the Equalizer sliders to match the gain values'
   },
   {
+    label: 'Stellio Equalizer', type: 'parametric', config: '8_PEAKING_WITH_SHELVES',
+    uiConfig: {
+      bw: false, showDownload: true, showFsControl: true,
+      filterNames: { LOW_SHELF: 'Low shelf', PEAKING: 'Peak', HIGH_SHELF: 'High shelf', PREAMP: 'Preamp' },
+      columnNames: { fc: 'Frequency (Hz)', gain: 'Gain (dB)', q: 'Q' }
+    },
+    instructions: 'Download the file to your phone. In Stellio Equalizer, tap the preset name at the top of the Tune tab, tap "Import" and select the file. The preamp is applied with the preset.'
+  },
+  {
     label: 'USB Audio Player PRO', type: 'parametric', config: 'USB_AUDIO_PLAYER_PRO',
     uiConfig: {
       bw: false, showDownload: false, showFsControl: true,
