@@ -38,7 +38,7 @@
     "jest-resolve": "^27.4.2",
     "jest-watch-typeahead": "^1.0.0",
     "mini-css-extract-plugin": "^2.4.5",
-    "papaparse": "^5.3.2",
+    "papaparse": "^5.7.1",
     "platform-detect": "^3.0.1",
     "postcss": "^8.4.4",
     "postcss-flexbugs-fixes": "^5.0.2",
